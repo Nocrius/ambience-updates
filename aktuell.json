@@ -1,7 +1,7 @@
 {
-  "version": "1.2.5",
-  "hinweis": "Ideen-Box schickt direkt an Jeremias, neutrale Lautsprechernamen",
-  "paket": "pakete/1.2.5.zip",
-  "groesse": 104352,
-  "sha256": "c3ed8542bbf99faabc733bccee4e63fbe99ccc8b36ab1b61d0cb3ff3ffae1b28"
+  "version": "1.2.6",
+  "hinweis": "Mithören versteht Beschreibungen und reagiert schneller, Lampen bleiben nicht mehr hängen",
+  "paket": "pakete/1.2.6.zip",
+  "groesse": 107202,
+  "sha256": "4ff6cb96218ebb58db9d178657f6c8ebadf6ca649c6d9dc80aecf1b2bcad9d20"
 }
