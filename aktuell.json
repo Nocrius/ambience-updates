@@ -1,7 +1,7 @@
 {
-  "version": "1.2.3",
-  "hinweis": "Mithören reagiert schneller und erkennt jeden Szenennamen",
-  "paket": "pakete/1.2.3.zip",
-  "groesse": 104593,
-  "sha256": "657592d9f4dbb044bd8a12de7a1d4e7c2c0883b8b83f21aefc0f50ceecf59952"
+  "version": "1.2.4",
+  "hinweis": "Ton für Szenen und Effekte getrennt wählbar, Ideen-Box, Neuigkeiten nach Updates",
+  "paket": "pakete/1.2.4.zip",
+  "groesse": 103162,
+  "sha256": "b572badc6f2a508a069b14888b5a31131ff805142eed81a979ad469c4d89c4ed"
 }
