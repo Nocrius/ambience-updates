@@ -1,7 +1,7 @@
 {
-  "version": "1.2.6",
-  "hinweis": "Mithören versteht Beschreibungen und reagiert schneller, Lampen bleiben nicht mehr hängen",
-  "paket": "pakete/1.2.6.zip",
-  "groesse": 107202,
-  "sha256": "4ff6cb96218ebb58db9d178657f6c8ebadf6ca649c6d9dc80aecf1b2bcad9d20"
+  "version": "1.2.7",
+  "hinweis": "Ideen-Box auch auf dem Startbildschirm",
+  "paket": "pakete/1.2.7.zip",
+  "groesse": 112700,
+  "sha256": "31023948b9b786115f311c41dd3dc50467e6391591d965d58ab8f5dbe92b326e"
 }
