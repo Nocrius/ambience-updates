@@ -1,7 +1,7 @@
 {
-  "version": "1.2.4",
-  "hinweis": "Ton für Szenen und Effekte getrennt wählbar, Ideen-Box, Neuigkeiten nach Updates",
-  "paket": "pakete/1.2.4.zip",
-  "groesse": 103162,
-  "sha256": "b572badc6f2a508a069b14888b5a31131ff805142eed81a979ad469c4d89c4ed"
+  "version": "1.2.5",
+  "hinweis": "Ideen-Box schickt direkt an Jeremias, neutrale Lautsprechernamen",
+  "paket": "pakete/1.2.5.zip",
+  "groesse": 104352,
+  "sha256": "c3ed8542bbf99faabc733bccee4e63fbe99ccc8b36ab1b61d0cb3ff3ffae1b28"
 }
