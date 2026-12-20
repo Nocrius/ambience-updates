@@ -1,63 +1,69 @@
 {
-  "version": "1.3.0",
-  "hinweis": "Eigene Sounds, getrennte Lautstärke für Atmosphäre und Effekte, gespeicherte Abläufe, Lampen-Check und ein Knopf zurück zur vorigen Version",
-  "paket": "pakete/1.3.0.zip",
-  "groesse": 2020149,
-  "sha256": "1d117be0f0c72c97b21178c9b07a163157d160aefebca1cc8b3ec0c1c9300d75",
-  "verlauf": [
-    {
-      "version": "1.2.2",
-      "paket": "pakete/1.2.2.zip",
-      "groesse": 1983483,
-      "sha256": "397663c704951302e5dfb7bc4456f636b8a0e14c37eccd881045f14db9b76099"
-    },
-    {
-      "version": "1.2.3",
-      "paket": "pakete/1.2.3.zip",
-      "groesse": 104593,
-      "sha256": "657592d9f4dbb044bd8a12de7a1d4e7c2c0883b8b83f21aefc0f50ceecf59952"
-    },
-    {
-      "version": "1.2.4",
-      "paket": "pakete/1.2.4.zip",
-      "groesse": 103162,
-      "sha256": "b572badc6f2a508a069b14888b5a31131ff805142eed81a979ad469c4d89c4ed"
-    },
-    {
-      "version": "1.2.5",
-      "paket": "pakete/1.2.5.zip",
-      "groesse": 104352,
-      "sha256": "c3ed8542bbf99faabc733bccee4e63fbe99ccc8b36ab1b61d0cb3ff3ffae1b28"
-    },
-    {
-      "version": "1.2.6",
-      "paket": "pakete/1.2.6.zip",
-      "groesse": 107202,
-      "sha256": "4ff6cb96218ebb58db9d178657f6c8ebadf6ca649c6d9dc80aecf1b2bcad9d20"
-    },
-    {
-      "version": "1.2.7",
-      "paket": "pakete/1.2.7.zip",
-      "groesse": 112700,
-      "sha256": "31023948b9b786115f311c41dd3dc50467e6391591d965d58ab8f5dbe92b326e"
-    },
-    {
-      "version": "1.2.8",
-      "paket": "pakete/1.2.8.zip",
-      "groesse": 116974,
-      "sha256": "78bbd2240265239f46e98866b5d44657db37709b70aedd92e8c3691784848ed8"
-    },
-    {
-      "version": "1.2.9",
-      "paket": "pakete/1.2.9.zip",
-      "groesse": 146255,
-      "sha256": "9079cd1a36c20477e0124d60c12efa2f780e0444f44d258082c297d5dc3166e7"
-    },
-    {
-      "version": "1.3.0",
-      "paket": "pakete/1.3.0.zip",
-      "groesse": 2020149,
-      "sha256": "1d117be0f0c72c97b21178c9b07a163157d160aefebca1cc8b3ec0c1c9300d75"
-    }
-  ]
+    "version":  "1.3.1",
+    "hinweis":  "Ton bleibt beim Wechsel vom Computer auf eine WLAN-Box nicht mehr am Computer hängen, und ein Absturz beim Lautsprecherwechsel ist behoben",
+    "paket":  "pakete/1.3.1.zip",
+    "groesse":  53264,
+    "sha256":  "ddca642e64416823d014d816a71b74f516593e9d2365179724f36838024465fd",
+    "verlauf":  [
+                    {
+                        "version":  "1.2.2",
+                        "paket":  "pakete/1.2.2.zip",
+                        "groesse":  1983483,
+                        "sha256":  "397663c704951302e5dfb7bc4456f636b8a0e14c37eccd881045f14db9b76099"
+                    },
+                    {
+                        "version":  "1.2.3",
+                        "paket":  "pakete/1.2.3.zip",
+                        "groesse":  104593,
+                        "sha256":  "657592d9f4dbb044bd8a12de7a1d4e7c2c0883b8b83f21aefc0f50ceecf59952"
+                    },
+                    {
+                        "version":  "1.2.4",
+                        "paket":  "pakete/1.2.4.zip",
+                        "groesse":  103162,
+                        "sha256":  "b572badc6f2a508a069b14888b5a31131ff805142eed81a979ad469c4d89c4ed"
+                    },
+                    {
+                        "version":  "1.2.5",
+                        "paket":  "pakete/1.2.5.zip",
+                        "groesse":  104352,
+                        "sha256":  "c3ed8542bbf99faabc733bccee4e63fbe99ccc8b36ab1b61d0cb3ff3ffae1b28"
+                    },
+                    {
+                        "version":  "1.2.6",
+                        "paket":  "pakete/1.2.6.zip",
+                        "groesse":  107202,
+                        "sha256":  "4ff6cb96218ebb58db9d178657f6c8ebadf6ca649c6d9dc80aecf1b2bcad9d20"
+                    },
+                    {
+                        "version":  "1.2.7",
+                        "paket":  "pakete/1.2.7.zip",
+                        "groesse":  112700,
+                        "sha256":  "31023948b9b786115f311c41dd3dc50467e6391591d965d58ab8f5dbe92b326e"
+                    },
+                    {
+                        "version":  "1.2.8",
+                        "paket":  "pakete/1.2.8.zip",
+                        "groesse":  116974,
+                        "sha256":  "78bbd2240265239f46e98866b5d44657db37709b70aedd92e8c3691784848ed8"
+                    },
+                    {
+                        "version":  "1.2.9",
+                        "paket":  "pakete/1.2.9.zip",
+                        "groesse":  146255,
+                        "sha256":  "9079cd1a36c20477e0124d60c12efa2f780e0444f44d258082c297d5dc3166e7"
+                    },
+                    {
+                        "version":  "1.3.0",
+                        "paket":  "pakete/1.3.0.zip",
+                        "groesse":  2020149,
+                        "sha256":  "1d117be0f0c72c97b21178c9b07a163157d160aefebca1cc8b3ec0c1c9300d75"
+                    },
+                    {
+                        "version":  "1.3.1",
+                        "paket":  "pakete/1.3.1.zip",
+                        "groesse":  53264,
+                        "sha256":  "ddca642e64416823d014d816a71b74f516593e9d2365179724f36838024465fd"
+                    }
+                ]
 }
